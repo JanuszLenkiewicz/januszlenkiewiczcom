@@ -1,1 +1,1 @@
-W tym projekcie nie ma jeszcze lokalnego pliku `AGENTS.md` ani `CLAUDE.md` — przeczytaj [`README.md`](README.md) i stosuj globalne zasady z `~/.gemini/GEMINI.md` (`~/.claude/CLAUDE.md`).
+Przeczytaj w całości główny plik agenta tego projektu: [`AGENTS.md`](AGENTS.md) oraz stosuj globalne zasady z `~/.gemini/GEMINI.md` (`~/.claude/CLAUDE.md`).
